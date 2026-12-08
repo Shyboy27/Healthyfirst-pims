@@ -1,0 +1,9 @@
+out/
+bin/
+*.class
+*.exe
+*.jar
+!lib/*.jar
+src/Mousecolordemo.java
+.idea/
+.vscode/
